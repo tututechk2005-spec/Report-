@@ -1,0 +1,34 @@
+{
+  "name": "ai-crypto-trading-bot",
+  "version": "1.0.0",
+  "description": "AI-powered Telegram crypto trading bot with ICT strategy, Binance integration, and auto trading",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "pm2": "pm2 start index.js --name trading-bot --watch false"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "ws": "^8.18.0",
+    "uuid": "^9.0.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "crypto",
+    "trading",
+    "binance",
+    "ict",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}

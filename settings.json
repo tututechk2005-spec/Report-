@@ -1,0 +1,8 @@
+{
+  "risk_percent": 1,
+  "scan_interval": 30,
+  "max_trades": 5,
+  "welcome_message": "",
+  "trading_pairs": [],
+  "maintenance": false
+}
